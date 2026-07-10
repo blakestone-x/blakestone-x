@@ -9,5 +9,7 @@ A model is a calculator. A model with memory, pointed at a domain by someone who
 Here:
 
 - [engram](https://github.com/blakestone-x/engram): agent memory with an MCP server
+- [windlass](https://github.com/blakestone-x/windlass): looped orchestration of Claude Code sessions against machine-checkable success criteria
 - [lane-manager](https://github.com/blakestone-x/lane-manager): concurrent Claude Agent SDK orchestration
 - [crowsnest](https://github.com/blakestone-x/crowsnest): agent-fleet monitoring (Tauri + Rust + React)
+- [burnrate](https://github.com/blakestone-x/burnrate): Claude Code usage dashboard (Python, stdlib only)
