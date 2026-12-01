@@ -8,10 +8,7 @@ A model is a calculator. A model with memory, pointed at a domain by someone who
 
 Work with pictures: [blakestone-x.github.io](https://blakestone-x.github.io)
 
-Here:
+Also here:
 
-- [engram](https://github.com/blakestone-x/engram): agent memory with an MCP server
-- [jev-mcp](https://github.com/blakestone-x/jev-mcp): MCP server for typed classify, score, check and match, with confidence on every answer
 - [lane-manager](https://github.com/blakestone-x/lane-manager): concurrent Claude Agent SDK orchestration
 - [aurora](https://github.com/blakestone-x/aurora): 3D spatial RGB engine that treats a wall of case fans as one volume
-- [quill](https://github.com/blakestone-x/quill): a sharper notepad with split panes, an inline calculator and a streaming agent
