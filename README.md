@@ -1,12 +1,8 @@
-Most AI agents are amnesiacs. Every session starts from zero, and for an agent you work with every day, that's the ceiling.
+I spent years in commercial HVAC/R operations: the books, the trucks, the dispatch board, then service across several states. Now I'm head of IT at the same kind of company and I build its software.
 
-I build memory and orchestration systems that fix it. The design borrows from human memory: working, episodic, semantic, and procedural tiers, with consolidation that runs like sleep. Memory that gets used gets stronger. Memory that doesn't decays out. The forgetting is the feature.
+I'm not a traditional engineer. I write the design and the rules, agents write most of the code, and I check it against the job it has to do. The dispatch board, the 3D store models and the coverage map at [blakestone-x.github.io](https://blakestone-x.github.io) were all made that way.
 
-I came to engineering through operations: accounting, fleet, dispatch, and multi-state service leadership in commercial HVAC/R. I build for the operation I used to run, so what ships has already been proven where it has to work.
-
-A model is a calculator. A model with memory, pointed at a domain by someone who knows the domain, is a colleague. The memory is the difference.
-
-Work with pictures: [blakestone-x.github.io](https://blakestone-x.github.io)
+The public repos here are the tools I needed along the way: memory for agents, a way to run several at once, a typed classifier server, and a notepad.
 
 Also here:
 
