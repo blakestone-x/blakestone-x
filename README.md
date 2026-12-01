@@ -6,10 +6,12 @@ I came to engineering through operations: accounting, fleet, dispatch, and multi
 
 A model is a calculator. A model with memory, pointed at a domain by someone who knows the domain, is a colleague. The memory is the difference.
 
+Work with pictures: [blakestone-x.github.io](https://blakestone-x.github.io)
+
 Here:
 
 - [engram](https://github.com/blakestone-x/engram): agent memory with an MCP server
-- [windlass](https://github.com/blakestone-x/windlass): looped orchestration of Claude Code sessions against machine-checkable success criteria
+- [jev-mcp](https://github.com/blakestone-x/jev-mcp): MCP server for typed classify, score, check and match, with confidence on every answer
 - [lane-manager](https://github.com/blakestone-x/lane-manager): concurrent Claude Agent SDK orchestration
-- [crowsnest](https://github.com/blakestone-x/crowsnest): agent-fleet monitoring (Tauri + Rust + React)
-- [burnrate](https://github.com/blakestone-x/burnrate): Claude Code usage dashboard (Python, stdlib only)
+- [aurora](https://github.com/blakestone-x/aurora): 3D spatial RGB engine that treats a wall of case fans as one volume
+- [quill](https://github.com/blakestone-x/quill): a sharper notepad with split panes, an inline calculator and a streaming agent
