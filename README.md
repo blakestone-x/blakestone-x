@@ -15,3 +15,19 @@ If you only try one, start with [Prebrief](https://github.com/blakestone-x/prebr
 - [Quill](https://github.com/blakestone-x/quill) is a Windows notepad with split panes and a calculator that works as you type.
 - [Aurora](https://github.com/blakestone-x/aurora) maps each LED to its position inside a PC case so a single wave can travel across nine fans and the pump.
 - [buildornot](https://github.com/blakestone-x/buildornot) takes a side project idea, finds similar tools, and gives you the case for and against building it.
+
+## Small offline tools
+
+For a quick demo, download [One Shift's HTML file](https://github.com/blakestone-x/one-shift/blob/41c0fb5edd81b370dc10b73842aee7bdb1f9c04a/index.html), open it locally, and switch from **Pairwise only** to **Common fit**. No install or account.
+
+**Review a change**
+- [Decision Delta](https://github.com/blakestone-x/decision-delta/blob/e3908d2fd224372737a427d5dc6abe2ed1c425bc/README.md#try-it) compares recorded decisions by case ID, so unchanged totals don't hide individual flips.
+- [Test Receipt](https://github.com/blakestone-x/test-receipt/blob/9b1dbc93d60bf891ee4187cbb1ad3f6806ac7159/README.md#try-it) checks JUnit reports against an expected test list to catch a passing run that missed a test.
+
+**Check a report**
+- [Clock Fold](https://github.com/blakestone-x/clock-fold/blob/c7b3bd87a167119494707efaa1aca0c1f1f9109b/README.md#try-it) shows both UTC candidates for a repeated local hour and flags times that never occurred.
+- [Count Window](https://github.com/blakestone-x/count-window/blob/0c7c016307f9792c86176581b190984b341c7135/README.md#try-it) checks totals and percentage changes without mistaking a missing day for a measured zero.
+
+**Plan a fit or a move**
+- [One Shift](https://github.com/blakestone-x/one-shift/blob/41c0fb5edd81b370dc10b73842aee7bdb1f9c04a/README.md#try-it) checks whether one sideways shift lines up a craft plate with every peg without turning it.
+- [Bin Rehearsal](https://github.com/blakestone-x/bin-rehearsal/blob/0f3a6b5f166c57d69ef1012edfdea28646334e83/README.md#try-it-offline) makes a printable shelf move card and uses one empty staging spot to break a cycle.
