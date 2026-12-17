@@ -18,7 +18,13 @@ If you only try one, start with [Prebrief](https://github.com/blakestone-x/prebr
 
 ## Small offline tools
 
-For a quick demo, download [One Shift's HTML file](https://github.com/blakestone-x/one-shift/blob/41c0fb5edd81b370dc10b73842aee7bdb1f9c04a/index.html), open it locally, and switch from **Pairwise only** to **Common fit**. No install or account.
+### Choose a first run
+
+- **In your browser: can three signs share one letter kit?** Open [Tile Truce's demo file](https://github.com/blakestone-x/tile-truce/blob/57804816d99f5763e3407dc44fd97b7026c624c5/demo.html) on GitHub, use **Download raw file**, then open it locally. Switch from five Es to four to see exactly which tile is missing.
+- **In your browser: does everything line up at once?** Download [One Shift's HTML file](https://github.com/blakestone-x/one-shift/blob/41c0fb5edd81b370dc10b73842aee7bdb1f9c04a/index.html) the same way. Switch from **Pairwise only** to **Common fit** to see why fitting each peg separately doesn't prove the plate fits.
+- **At a terminal: which narration lines need a new take?** Run [Whole Take's Python example](https://github.com/blakestone-x/whole-take/blob/bf3cc357a163c0d8c87036023d1692751bcd799d/README.md#try-it-offline). Every line is covered, but two approved clips overlap. It gives you the two lines to record again, without opening an audio file.
+
+### Browse by task
 
 **Review a change**
 - [Decision Delta](https://github.com/blakestone-x/decision-delta/blob/e3908d2fd224372737a427d5dc6abe2ed1c425bc/README.md#try-it) compares recorded decisions by case ID, so unchanged totals don't hide individual flips.
