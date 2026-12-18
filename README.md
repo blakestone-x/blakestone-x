@@ -2,13 +2,16 @@ I spent years in commercial HVAC/R operations: the books, the trucks, the dispat
 
 I'm not a traditional engineer. I write the design and the rules, agents write most of the code, and I check it against the job it has to do. The dispatch board, the 3D store models and the coverage map at [blakestone-x.github.io](https://blakestone-x.github.io) were all made that way.
 
-## Working with agents
+## Start here
 
-If you only try one, start with [Prebrief](https://github.com/blakestone-x/prebrief). Its [offline demo](https://github.com/blakestone-x/prebrief/blob/main/examples/quickstart.py) shows what a reviewer gets when it joins a project, what happens when nothing changes, and what it gets when someone makes a new decision. No model or API key needed.
+**See when Jev chooses and when it abstains.** Download the [Jev receipt inspector](https://github.com/blakestone-x/jev-mcp/blob/f9610105df007761b59d090b975607a48d534c17/examples/nbest/inspector.html) using **Download raw file**, then open it locally. Switch from **Close call** to **Acoustic guard**: the first example selects a candidate, the second abstains. These are recorded fictional cases, not live speech recognition or new model calls. For live typed choices, see [Jev MCP setup](https://github.com/blakestone-x/jev-mcp/blob/f9610105df007761b59d090b975607a48d534c17/README.md#install); it needs a TypeSafe key.
+
+**See what the next agent gets when it joins.** Run the [Prebrief quickstart](https://github.com/blakestone-x/prebrief/blob/749a0e3349251a70ab59f5d8fc1201c7d6ccee91/README.md#try-it-in-a-few-minutes). It shows the first briefing, no repeat when nothing changed, and the next update after a decision. It uses a temporary local database and doesn't need a model or API key.
+
+## Other agent tools
 
 - [Engram](https://github.com/blakestone-x/engram) keeps notes across sessions in Markdown you can read and edit.
 - [Lane Manager](https://github.com/blakestone-x/lane-manager) puts independent Claude Code sessions side by side in one terminal, each with its own working directory and history.
-- [jev-mcp](https://github.com/blakestone-x/jev-mcp) lets an agent ask Jev to pick from a fixed set of answers instead of generating text.
 
 ## Other projects
 
