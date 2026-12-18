@@ -4,7 +4,7 @@ I'm not a traditional engineer. I write the design and the rules, agents write m
 
 ## Start here
 
-**Can context fix what the speech decoder heard?** Try the [offline Jev walkthrough](https://github.com/blakestone-x/jev-mcp/blob/355ae7ec5a88b07c7ee57cbeeaa27e150d09b3e4/docs/offline-speech-demo.md). One fictional replay shows when Jev can recommend an existing candidate and when the acoustic gap makes it abstain. A separate example shows whether a better transcript was already in the decoder’s list. Both viewers open locally. No audio, model, or API key needed.
+**Same error count. Different misses.** Try the [Jev decoder comparison](https://github.com/blakestone-x/jev-mcp/blob/c5286021c900dbe9207be0df7ae3ddc30b312a7f/examples/paired/evidence.html). On GitHub, choose **Download raw file**, then open `evidence.html` in your browser. In the fictional example, NeMo and Moonshine tie overall, but each makes fewer errors on a different case. The [offline walkthrough](https://github.com/blakestone-x/jev-mcp/blob/c5286021c900dbe9207be0df7ae3ddc30b312a7f/docs/offline-speech-demo.md) shows how to reproduce the comparison and replay a saved Jev choice. The viewer needs no audio, model, or API key.
 
 **See what the next agent gets when it joins.** Run the [Prebrief quickstart](https://github.com/blakestone-x/prebrief/blob/749a0e3349251a70ab59f5d8fc1201c7d6ccee91/README.md#try-it-in-a-few-minutes). It shows the first briefing, no repeat when nothing changed, and the next update after a decision. It uses a temporary local database and doesn't need a model or API key.
 
