@@ -4,7 +4,7 @@ I'm not a traditional engineer. I write the design and the rules, agents write m
 
 ## Start here
 
-**See when Jev chooses and when it abstains.** Download the [Jev receipt inspector](https://github.com/blakestone-x/jev-mcp/blob/f9610105df007761b59d090b975607a48d534c17/examples/nbest/inspector.html) using **Download raw file**, then open it locally. Switch from **Close call** to **Acoustic guard**: the first example selects a candidate, the second abstains. These are recorded fictional cases, not live speech recognition or new model calls. For live typed choices, see [Jev MCP setup](https://github.com/blakestone-x/jev-mcp/blob/f9610105df007761b59d090b975607a48d534c17/README.md#install); it needs a TypeSafe key.
+**Can context fix what the speech decoder heard?** Try the [offline Jev walkthrough](https://github.com/blakestone-x/jev-mcp/blob/355ae7ec5a88b07c7ee57cbeeaa27e150d09b3e4/docs/offline-speech-demo.md). One fictional replay shows when Jev can recommend an existing candidate and when the acoustic gap makes it abstain. A separate example shows whether a better transcript was already in the decoder’s list. Both viewers open locally. No audio, model, or API key needed.
 
 **See what the next agent gets when it joins.** Run the [Prebrief quickstart](https://github.com/blakestone-x/prebrief/blob/749a0e3349251a70ab59f5d8fc1201c7d6ccee91/README.md#try-it-in-a-few-minutes). It shows the first briefing, no repeat when nothing changed, and the next update after a decision. It uses a temporary local database and doesn't need a model or API key.
 
